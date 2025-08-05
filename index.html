@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Smoochie’s Newsletter Signup</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Helvetica Neue', sans-serif;
+      background-color: #fae3e6;
+      color: #333;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+    }
+
+    .popup {
+      background: white;
+      padding: 2rem;
+      border-radius: 1rem;
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+      max-width: 400px;
+      width: 90%;
+      border: 4px solid #995158;
+    }
+
+    h2 {
+      color: #995158;
+      margin-bottom: 0.5rem;
+    }
+
+    p {
+      margin-top: 0;
+      margin-bottom: 1.5rem;
+      font-size: 1rem;
+    }
+
+    input[type="text"],
+    input[type="email"] {
+      width: 100%;
+      padding: 0.75rem;
+      margin-bottom: 1rem;
+      border: 2px solid #995158;
+      border-radius: 0.5rem;
+      font-size: 1rem;
+    }
+
+    button {
+      background-color: #995158;
+      color: white;
+      border: none;
+      padding: 0.75rem 1.25rem;
+      font-size: 1rem;
+      border-radius: 0.5rem;
+      cursor: pointer;
+      width: 100%;
+    }
+
+    button:hover {
+      background-color: #7d3f49;
+    }
+
+    .thank-you {
+      display: none;
+      text-align: center;
+      color: #995158;
+      font-weight: bold;
+      font-size: 1.2rem;
+      margin-top: 1rem;
+    }
+  </style>
+</head>
+<body>
+  <div class="popup">
+    <h2>Join the Smoochie’s Newsletter</h2>
+    <p>Get early access to new bakes, exclusive test taster invites, and sweet deals on the first of every month.</p>
+    
+    <!-- Replace the form below with your actual KIT embed if you have one -->
+    <form id="newsletter-form">
+      <input type="text" name="firstName" placeholder="First Name" />
+      <input type="email" name="email" placeholder="Email Address" required />
+      <button type="submit">Subscribe</button>
+    </form>
+
+    <div class="thank-you" id="thank-you-message">
+      You're on the list! Thanks for joining the Smoochies fam!
+    </div>
+  </div>
+
+  <script>
+    const form = document.getElementById('newsletter-form');
+    const thankYou = document.getElementById('thank-you-message');
+
+    form.addEventListener('submit', function(e) {
+      e.preventDefault();
+      form.style.display = 'none';
+      thankYou.style.display = 'block';
+    });
+  </script>
+</body>
+</html>
